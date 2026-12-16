@@ -57,7 +57,7 @@
       "status": 0,
       "moduleStatus": 0,
       "moduleAppReason": "Aanmelden Parkeren is tijdelijk niet beschikbaar in de app door een storing. Bekijk op amsterdam.nl hoe u parkeren op een andere manier kunt regelen.",
-      "moduleFallbackUrl": "https://www.amsterdam.nl/parkeren/",
+      "moduleFallbackUrl": "https://parkeervergunningen.amsterdam.nl/",
       "moduleButtonLabel": "Bekijk informatie over parkeren",
       "releaseStatus": 1,
       "releaseAppReason": null,
