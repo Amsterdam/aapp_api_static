@@ -1,6 +1,6 @@
 /**
  * This script will redirect the user to the Amsterdam app.
- * It will also inset the deeplink in the link.
+ * It will also insert the deeplink in the link.
  */
 (function () {
     const params = new URLSearchParams(document.location.search)
